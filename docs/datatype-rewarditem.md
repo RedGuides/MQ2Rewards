@@ -10,37 +10,37 @@ Gives information about the specified reward, including number of options, items
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='string', name='Text') }}
+/// member | string Text
+Returns name of the indicated reward if available; else NULL
+///
 
-:   Returns name of the indicated reward if available; else NULL
+/// member | bool Selected
+Returns TRUE if indicated reward is available and selected; else FALSE
+///
 
-### {{ renderMember(type='bool', name='Selected') }}
+/// member | bool Select
+Selects the specified reward. TRUE if available and able to select; otherwise FALSE.
+///
 
-:   Returns TRUE if indicated reward is available and selected; else FALSE
+/// member | bool Claim
+Claims the specified reward if available and option (if any) selected. TRUE if able to claim; otherwise FALSE
+///
 
-### {{ renderMember(type='bool', name='Select') }}
+/// member | int Options
+Returns number of options for the specified reward if available. Otherwise NULL.
+///
 
-:   Selects the specified reward. TRUE if available and able to select; otherwise FALSE.
+/// member | RewardOption Option[#|name]
+Returns the appropriate option by index or name; else returns NULL
+///
 
-### {{ renderMember(type='bool', name='Claim') }}
+/// member | int Items
+Returns number of items (right-side list) for the specified reward and selected option if available. Otherwise NULL.
+///
 
-:   Claims the specified reward if available and option (if any) selected. TRUE if able to claim; otherwise FALSE
-
-### {{ renderMember(type='int', name='Options') }}
-
-:   Returns number of options for the specified reward if available. Otherwise NULL.
-
-### {{ renderMember(type='RewardOption', name='Option', params='#|name') }}
-
-:   Returns the appropriate option by index or name; else returns NULL
-
-### {{ renderMember(type='int', name='Items') }}
-
-:   Returns number of items (right-side list) for the specified reward and selected option if available. Otherwise NULL.
-
-### {{ renderMember(type='RewardOptionItem', name='Item', params='#|name') }}
-
-:   Returns the appropriate item by index or name; else returns NULL
+/// member | RewardOptionItem Item[#|name]
+Returns the appropriate item by index or name; else returns NULL
+///
 
 <!--dt-members-end-->
 

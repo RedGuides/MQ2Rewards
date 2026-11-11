@@ -10,25 +10,25 @@ Returns information on reward options. Must specify reward and option, e.g. `Rew
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='string', name='Text') }}
+/// member | string Text
+Returns name of the indicated option if available; else NULL
+///
 
-:   Returns name of the indicated option if available; else NULL
+/// member | bool Selected
+Returns TRUE if the indicated option is available and selected; otherwise FALSE
+///
 
-### {{ renderMember(type='bool', name='Selected') }}
+/// member | bool Select
+Selects the specified option. TRUE if available and able to select; otherwise FALSE
+///
 
-:   Returns TRUE if the indicated option is available and selected; otherwise FALSE
+/// member | int ItemCount
+Returns number of items (right-side list) for the specified reward and selected option if available. Otherwise NULL.
+///
 
-### {{ renderMember(type='bool', name='Select') }}
-
-:   Selects the specified option. TRUE if available and able to select; otherwise FALSE
-
-### {{ renderMember(type='int', name='ItemCount') }}
-
-:   Returns number of items (right-side list) for the specified reward and selected option if available. Otherwise NULL.
-
-### {{ renderMember(type='RewardOptionItem', name='Item', params='#|name') }}
-
-:   Returns the appropriate item by index or name; else returns NULL
+/// member | RewardOptionItem Item[#|name]
+Returns the appropriate item by index or name; else returns NULL
+///
 
 <!--dt-members-end-->
 

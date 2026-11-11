@@ -10,17 +10,17 @@ Information on the number of rewards, and their index or name
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='int', name='Count') }}
+/// member | int Count
+Returns number of currently pending rewards
+///
 
-:   Returns number of currently pending rewards
+/// member | RewardItem Reward[#]
+Returns the reward by specified index
+///
 
-### {{ renderMember(type='RewardItem', name='Reward', params='#') }}
-
-:   Returns the reward by specified index
-
-### {{ renderMember(type='RewardItem', name='Reward', params='name') }}
-
-:   Returns the reward by name
+/// member | RewardItem Reward[name]
+Returns the reward by name
+///
 
 <!--dt-members-end-->
 

@@ -10,9 +10,9 @@ Returns name of the indicated option if available; else NULL. Must specify rewar
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='string', name='Text') }}
-
-:   Returns name of the indicated option if available; else NULL
+/// member | string Text
+Returns name of the indicated option if available; else NULL
+///
 
 <!--dt-members-end-->
 

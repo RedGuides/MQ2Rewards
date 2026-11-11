@@ -10,9 +10,9 @@ Holds several data types which return detailed information on the reward screen,
 
 ## Forms
 <!--tlo-forms-start-->
-### {{ renderMember(type='Rewards', name='Rewards') }}
-
-:   Returns the word "Rewards" if loaded
+/// member | Rewards Rewards
+Returns the word "Rewards" if loaded
+///
 
 <!--tlo-forms-end-->
 
